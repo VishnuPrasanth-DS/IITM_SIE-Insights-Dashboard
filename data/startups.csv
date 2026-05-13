@@ -1,0 +1,44 @@
+startup_id,team_id,startup_name,domain,funding_stage,total_raised_inr,employees,revenue_inr,status,founded_year,program_origin,patents_filed,products_launched
+S001,T002,MedTeTech_001,MedTech,Series B,156800000,35,3034825,Active,2023,Nirmaan,3,0
+S002,T007,MedTeTech_002,MedTech,Pre-Seed,2200000,46,4066057,Active,2025,Nirmaan,4,1
+S003,T008,CleanTech_003,CleanEnergy,Series A,21400000,7,1884925,Shutdown,2020,Nirmaan,3,0
+S004,T016,SustaTech_004,Sustainability,Seed,8800000,47,2293654,Active,2023,Both,3,1
+S005,T017,DeepTTech_005,DeepTech,Seed,7400000,49,1145114,Pivoted,2022,Nirmaan,3,2
+S006,T018,FinTeTech_006,FinTech,Bootstrapped,0,48,2504467,Pivoted,2024,Both,3,1
+S007,T020,SustaTech_007,Sustainability,Seed,6900000,31,2699264,Pivoted,2025,Nirmaan,1,3
+S008,T021,FinTeTech_008,FinTech,Pre-Seed,1800000,47,3197998,Active,2025,Both,1,3
+S009,T024,FinTeTech_009,FinTech,Bootstrapped,0,30,836442,Active,2023,Nirmaan,0,1
+S010,T031,EdTecTech_010,EdTech,Seed,14900000,32,2223172,Active,2025,Nirmaan,3,0
+S011,T032,AgriTTech_011,AgriTech,Series B,279800000,36,301143,Active,2021,CFI,2,1
+S012,T034,FinTeTech_012,FinTech,Series A,30000000,30,1395568,Active,2020,Both,0,2
+S013,T036,AgriTTech_013,AgriTech,Series A,58300000,11,2048476,Active,2024,Nirmaan,1,1
+S014,T039,MedTeTech_014,MedTech,Pre-Seed,2400000,33,4891876,Active,2023,CFI,2,3
+S015,T041,AgriTTech_015,AgriTech,Pre-Seed,500000,45,4585197,Active,2023,Both,2,2
+S016,T042,HealtTech_016,HealthTech,Seed,11300000,21,1671153,Shutdown,2023,Nirmaan,0,1
+S017,T043,FinTeTech_017,FinTech,Seed,9800000,3,3320259,Active,2024,CFI,0,3
+S018,T046,FinTeTech_018,FinTech,Series A,43500000,16,1594942,Active,2025,Nirmaan,1,0
+S019,T051,HealtTech_019,HealthTech,Bootstrapped,0,4,4861817,Active,2021,CFI,0,2
+S020,T053,FinTeTech_020,FinTech,Seed,4700000,36,3069035,Active,2022,Nirmaan,1,2
+S021,T056,RobotTech_021,Robotics,Bootstrapped,0,9,3928648,Shutdown,2021,CFI,1,3
+S022,T057,FinTeTech_022,FinTech,Bootstrapped,0,2,2218439,Active,2023,CFI,2,2
+S023,T069,AgriTTech_023,AgriTech,Seed,14500000,45,1961440,Active,2024,Both,4,2
+S024,T071,SustaTech_024,Sustainability,Bootstrapped,0,46,2534954,Active,2020,Nirmaan,1,0
+S025,T073,FinTeTech_025,FinTech,Bootstrapped,0,17,4509267,Active,2023,Nirmaan,2,3
+S026,T074,EdTecTech_026,EdTech,Seed,13800000,33,3423524,Pivoted,2022,CFI,0,2
+S027,T077,FinTeTech_027,FinTech,Pre-Seed,1900000,8,3081428,Active,2025,Nirmaan,2,0
+S028,T078,MedTeTech_028,MedTech,Seed,14800000,7,1779272,Active,2024,Nirmaan,0,0
+S029,T080,MedTeTech_029,MedTech,Series A,77800000,6,4649031,Active,2021,Nirmaan,1,2
+S030,T082,FinTeTech_030,FinTech,Series A,48300000,10,4531655,Active,2021,CFI,0,0
+S031,T084,CleanTech_031,CleanEnergy,Pre-Seed,1600000,3,1461683,Active,2021,Nirmaan,3,0
+S032,T085,CleanTech_032,CleanEnergy,Series A,57000000,39,914811,Active,2021,Nirmaan,4,0
+S033,T086,EdTecTech_033,EdTech,Series A,66900000,5,4017991,Pivoted,2023,Nirmaan,0,3
+S034,T087,RobotTech_034,Robotics,Series A,28200000,40,1244314,Active,2022,Nirmaan,4,2
+S035,T089,DeepTTech_035,DeepTech,Seed,9200000,34,3608773,Active,2025,CFI,0,1
+S036,T095,FinTeTech_036,FinTech,Seed,7700000,27,3489574,Exited,2022,Nirmaan,3,2
+S037,T100,HealtTech_037,HealthTech,Series A,35600000,6,765248,Pivoted,2020,CFI,3,0
+S038,T101,MedTeTech_038,MedTech,Series A,33300000,39,4710928,Active,2025,Nirmaan,0,3
+S039,T103,SpaceTech_039,SpaceTech,Seed,13600000,40,2621011,Active,2024,CFI,4,1
+S040,T113,FinTeTech_040,FinTech,Pre-Seed,2000000,37,3083325,Active,2022,Nirmaan,4,1
+S041,T115,AgriTTech_041,AgriTech,Series A,77000000,40,2243514,Active,2022,Nirmaan,2,2
+S042,T116,FinTeTech_042,FinTech,Seed,13600000,6,1190130,Exited,2020,Nirmaan,0,1
+S043,T119,FinTeTech_043,FinTech,Seed,6800000,21,2721120,Exited,2024,CFI,4,0

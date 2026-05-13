@@ -1,0 +1,61 @@
+funding_id,donor_org,program,year,amount_inr,utilized_inr,utilization_pct,status,purpose,reporting_due
+F001,HDFC Bank Parivartan,Nirmaan,2025,3900000,3828294,98.2,Pending,Events,2025-12-01
+F002,Meta Social Impact,CFI,2024,9300000,6459045,69.5,Received,Equipment,2024-12-17
+F003,HDFC Bank Parivartan,Nirmaan,2024,9300000,6016786,64.7,Received,Mentorship,2024-09-01
+F004,Google.org,Nirmaan,2023,6300000,5664291,89.9,Utilized,Equipment,2023-10-03
+F005,Google.org,Events,2023,3600000,3139692,87.2,Received,Equipment,2023-09-28
+F006,Infosys Foundation,CFI,2024,1400000,1353657,96.7,Pending,Stipends,2024-04-13
+F007,Reliance Foundation,Nirmaan,2023,2600000,1901242,73.1,Utilized,Research,2023-10-26
+F008,Mahindra Rise,Events,2025,1600000,1535289,96.0,Pending,Stipends,2025-08-01
+F009,Mahindra Rise,Nirmaan,2025,7700000,4797829,62.3,Received,Infrastructure,2025-07-22
+F010,Google.org,CFI,2024,500000,449160,89.8,Pending,Research,2024-02-02
+F011,Mahindra Rise,CFI,2022,1300000,1292791,99.4,Pending,Mentorship,2022-11-25
+F012,JSW Foundation,Nirmaan,2025,5200000,5185141,99.7,Reporting,Equipment,2025-07-12
+F013,Reliance Foundation,CFI,2022,9200000,9068051,98.6,Utilized,Infrastructure,2022-04-02
+F014,HCL Foundation,Events,2025,7200000,4686759,65.1,Utilized,Events,2025-08-26
+F015,HCL Foundation,CFI,2025,7300000,5487487,75.2,Received,Events,2025-04-07
+F016,JSW Foundation,Nirmaan,2022,900000,831412,92.4,Reporting,Infrastructure,2022-05-04
+F017,Tata Trusts,Nirmaan,2023,1300000,832466,64.0,Utilized,Infrastructure,2023-05-06
+F018,Reliance Foundation,CFI,2022,5600000,4343276,77.6,Utilized,Infrastructure,2022-03-13
+F019,Google.org,CFI,2024,3400000,3149469,92.6,Pending,Research,2024-06-13
+F020,Meta Social Impact,Nirmaan,2023,4300000,4087164,95.1,Pending,Events,2023-02-01
+F021,Reliance Foundation,Nirmaan,2023,8500000,7407750,87.2,Reporting,Research,2023-12-10
+F022,JSW Foundation,Nirmaan,2025,7200000,5237955,72.7,Received,Mentorship,2025-10-03
+F023,HDFC Bank Parivartan,Events,2025,3500000,3289077,94.0,Received,Equipment,2025-01-30
+F024,Wipro CSR,Nirmaan,2025,5800000,4772905,82.3,Received,Events,2025-11-28
+F025,Infosys Foundation,Nirmaan,2022,6200000,5820890,93.9,Utilized,Infrastructure,2022-05-18
+F026,Tata Trusts,Events,2025,9100000,7662088,84.2,Received,Stipends,2025-12-10
+F027,Robert Bosch,CFI,2023,6600000,4511467,68.4,Reporting,Mentorship,2023-04-08
+F028,Mahindra Rise,Infrastructure,2022,10000000,9998288,100.0,Utilized,Research,2022-04-15
+F029,HDFC Bank Parivartan,Nirmaan,2025,3500000,2872911,82.1,Pending,Events,2025-06-07
+F030,Mahindra Rise,Nirmaan,2024,5100000,4106145,80.5,Utilized,Research,2024-08-28
+F031,JSW Foundation,CFI,2024,3100000,2319674,74.8,Utilized,Research,2024-03-15
+F032,Google.org,Nirmaan,2022,3800000,3121033,82.1,Pending,Mentorship,2022-04-11
+F033,HCL Foundation,Nirmaan,2024,3400000,2556582,75.2,Utilized,Research,2024-06-21
+F034,Meta Social Impact,Events,2024,6700000,6610242,98.7,Pending,Research,2024-06-29
+F035,Mahindra Rise,CFI,2023,2200000,1953875,88.8,Utilized,Research,2023-01-31
+F036,Meta Social Impact,CFI,2022,1400000,1369305,97.8,Received,Mentorship,2022-11-19
+F037,Tata Trusts,CFI,2023,1300000,1147728,88.3,Pending,Infrastructure,2023-11-13
+F038,Tata Trusts,Nirmaan,2025,8900000,7076761,79.5,Pending,Infrastructure,2025-09-29
+F039,Tata Trusts,Nirmaan,2024,7300000,7234239,99.1,Utilized,Equipment,2024-04-01
+F040,HCL Foundation,CFI,2022,1700000,1376582,81.0,Pending,Events,2022-05-17
+F041,JSW Foundation,Nirmaan,2025,1500000,1123830,74.9,Received,Research,2025-04-26
+F042,Infosys Foundation,Nirmaan,2024,9200000,8567268,93.1,Utilized,Infrastructure,2024-02-17
+F043,Mahindra Rise,CFI,2025,5300000,3979599,75.1,Received,Mentorship,2025-02-12
+F044,Robert Bosch,Nirmaan,2025,6000000,5147777,85.8,Utilized,Infrastructure,2025-09-28
+F045,Google.org,Nirmaan,2022,3400000,2327527,68.5,Received,Infrastructure,2022-12-17
+F046,Tata Trusts,CFI,2024,7400000,6107989,82.5,Utilized,Infrastructure,2024-04-16
+F047,Infosys Foundation,CFI,2023,9600000,8912265,92.8,Pending,Stipends,2023-07-19
+F048,Wipro CSR,Events,2024,5400000,4872116,90.2,Utilized,Infrastructure,2024-09-13
+F049,HCL Foundation,Events,2024,1100000,702981,63.9,Received,Stipends,2024-10-31
+F050,HDFC Bank Parivartan,Events,2025,4600000,2814511,61.2,Pending,Mentorship,2025-07-02
+F051,Google.org,Nirmaan,2025,6000000,4045770,67.4,Received,Stipends,2025-06-01
+F052,HDFC Bank Parivartan,CFI,2023,9600000,6042265,62.9,Utilized,Research,2023-03-20
+F053,Infosys Foundation,CFI,2025,4500000,3349260,74.4,Received,Events,2025-05-19
+F054,JSW Foundation,Nirmaan,2022,2100000,1333329,63.5,Pending,Equipment,2022-02-22
+F055,Infosys Foundation,Nirmaan,2022,1600000,1186505,74.2,Utilized,Equipment,2022-01-07
+F056,Infosys Foundation,Events,2024,5700000,4304182,75.5,Pending,Mentorship,2024-10-19
+F057,Wipro CSR,CFI,2023,9200000,6921093,75.2,Received,Mentorship,2023-02-02
+F058,HDFC Bank Parivartan,Nirmaan,2023,6000000,4262308,71.0,Received,Events,2023-05-07
+F059,Mahindra Rise,CFI,2025,8100000,6858006,84.7,Received,Equipment,2025-06-20
+F060,JSW Foundation,Events,2025,4700000,3647619,77.6,Utilized,Stipends,2025-03-11

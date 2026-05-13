@@ -1,0 +1,41 @@
+mou_id,partner_name,partner_type,signed_date,expiry_date,validity_months,is_active,purpose,program,deliverables_met,total_deliverables
+MOU001,Partner_001,Research Collab,2022-05-02,2024-09-18,29,0,Placement,SIE,1,4
+MOU002,Partner_002,International Univ,2023-10-22,2026-01-09,27,0,Lab Access,CFI,5,5
+MOU003,Partner_003,International Univ,2024-04-28,2027-04-13,36,1,Joint Research,Nirmaan,0,6
+MOU004,Partner_004,Government Body,2024-11-21,2027-04-10,29,1,Lab Access,SIE,2,7
+MOU005,Partner_005,International Univ,2022-01-06,2023-05-31,17,0,Placement,Nirmaan,2,3
+MOU006,Partner_006,Research Collab,2024-12-30,2028-01-14,37,1,Lab Access,SIE,3,5
+MOU007,Partner_007,Government Body,2023-10-24,2026-04-11,30,0,Mentorship,Nirmaan,4,6
+MOU008,Partner_008,Industry Partner,2023-12-05,2025-02-27,15,0,Joint Research,Nirmaan,3,3
+MOU009,Partner_009,International Univ,2022-09-12,2024-07-03,22,0,Lab Access,CFI,3,4
+MOU010,Partner_010,Research Collab,2022-09-28,2025-04-15,31,0,Funding,CFI,2,5
+MOU011,Partner_011,Research Collab,2022-06-18,2025-05-03,35,0,Joint Research,CFI,2,8
+MOU012,Partner_012,Industry Partner,2023-04-25,2026-07-08,39,1,Placement,CFI,1,6
+MOU013,Partner_013,NGO,2022-06-09,2024-01-30,20,0,Student Exchange,Nirmaan,3,3
+MOU014,Partner_014,Industry Partner,2022-01-17,2024-10-03,33,0,Lab Access,Nirmaan,3,3
+MOU015,Partner_015,Industry Partner,2023-04-14,2026-03-29,36,0,Placement,SIE,0,5
+MOU016,Partner_016,Research Collab,2024-01-23,2026-08-10,31,1,Lab Access,SIE,1,8
+MOU017,Partner_017,NGO,2022-10-20,2024-02-12,16,0,Mentorship,CFI,5,4
+MOU018,Partner_018,Research Collab,2024-06-20,2027-04-06,34,1,Placement,Nirmaan,3,7
+MOU019,Partner_019,Industry Partner,2024-06-25,2026-07-15,25,1,Joint Research,CFI,0,7
+MOU020,Partner_020,International Univ,2024-02-26,2026-12-12,34,1,Funding,SIE,1,5
+MOU021,Partner_021,NGO,2022-06-22,2024-09-09,27,0,Mentorship,Nirmaan,4,5
+MOU022,Partner_022,Research Collab,2022-02-24,2024-09-11,31,0,Mentorship,Nirmaan,1,8
+MOU023,Partner_023,Industry Partner,2024-03-13,2026-08-30,30,1,Student Exchange,Nirmaan,0,4
+MOU024,Partner_024,NGO,2024-10-20,2026-02-12,16,0,Joint Research,SIE,2,4
+MOU025,Partner_025,International Univ,2024-03-03,2028-02-11,48,1,Funding,Nirmaan,1,6
+MOU026,Partner_026,NGO,2022-05-30,2023-06-24,13,0,Joint Research,CFI,1,3
+MOU027,Partner_027,NGO,2022-05-04,2025-05-18,37,0,Funding,Nirmaan,4,6
+MOU028,Partner_028,Industry Partner,2024-05-17,2027-06-01,37,1,Placement,Nirmaan,4,4
+MOU029,Partner_029,Government Body,2023-07-23,2024-12-14,17,0,Joint Research,Nirmaan,1,4
+MOU030,Partner_030,International Univ,2025-01-03,2027-08-21,32,1,Mentorship,Nirmaan,5,8
+MOU031,Partner_031,International Univ,2022-05-16,2024-12-01,31,0,Placement,SIE,1,3
+MOU032,Partner_032,International Univ,2023-05-16,2024-10-07,17,0,Joint Research,Nirmaan,4,3
+MOU033,Partner_033,Industry Partner,2023-09-26,2025-08-16,23,0,Joint Research,Nirmaan,5,3
+MOU034,Partner_034,Government Body,2022-12-02,2026-06-14,43,1,Mentorship,Nirmaan,5,5
+MOU035,Partner_035,Research Collab,2022-12-08,2025-10-23,35,0,Placement,SIE,2,8
+MOU036,Partner_036,Government Body,2022-08-30,2023-09-24,13,0,Lab Access,CFI,0,5
+MOU037,Partner_037,International Univ,2025-03-26,2026-07-19,16,1,Lab Access,Nirmaan,0,6
+MOU038,Partner_038,Government Body,2025-03-06,2026-12-26,22,1,Student Exchange,CFI,0,7
+MOU039,Partner_039,NGO,2022-08-25,2024-10-13,26,0,Joint Research,CFI,0,4
+MOU040,Partner_040,Government Body,2022-04-05,2025-09-16,42,0,Lab Access,SIE,1,3

@@ -1,0 +1,31 @@
+mentor_id,mentor_name,mentor_type,domain,sessions_conducted,teams_mentored,rating,active_since,availability,nda_signed,compensation_type
+M001,Mentor_001,Faculty,DeepTech,40,4,4.2,2022-07-01,On-demand,1,Honorarium
+M002,Mentor_002,Investor,MedTech,17,6,4.1,2023-02-07,Weekly,1,Equity
+M003,Mentor_003,Alumni,MedTech,36,3,4.5,2023-07-18,Monthly,1,Honorarium
+M004,Mentor_004,Alumni,SpaceTech,20,2,4.7,2023-02-23,On-demand,1,Honorarium
+M005,Mentor_005,Alumni,FinTech,11,7,4.7,2022-03-17,On-demand,1,Honorarium
+M006,Mentor_006,Serial Entrepreneur,Robotics,36,9,4.9,2023-12-10,On-demand,1,Honorarium
+M007,Mentor_007,Serial Entrepreneur,MedTech,7,2,4.7,2023-11-05,Weekly,1,Equity
+M008,Mentor_008,Industry Expert,MedTech,27,6,4.9,2023-03-17,Monthly,0,Honorarium
+M009,Mentor_009,Alumni,Sustainability,35,9,4.4,2023-08-13,Bi-weekly,1,Honorarium
+M010,Mentor_010,Investor,MedTech,34,3,4.0,2022-01-26,On-demand,1,Honorarium
+M011,Mentor_011,Industry Expert,EdTech,11,6,4.0,2023-04-12,Bi-weekly,1,Honorarium
+M012,Mentor_012,Investor,EdTech,30,8,4.0,2022-11-04,Monthly,1,Pro-bono
+M013,Mentor_013,Industry Expert,DeepTech,8,3,4.9,2022-09-07,Bi-weekly,1,Honorarium
+M014,Mentor_014,Serial Entrepreneur,Robotics,31,4,4.7,2023-10-07,Bi-weekly,1,Equity
+M015,Mentor_015,Investor,Robotics,3,10,4.8,2023-04-06,On-demand,1,Equity
+M016,Mentor_016,Alumni,CleanEnergy,19,2,4.4,2023-07-04,Bi-weekly,1,Pro-bono
+M017,Mentor_017,Investor,EdTech,18,8,4.3,2023-10-17,Weekly,1,Equity
+M018,Mentor_018,Investor,MedTech,9,6,4.0,2023-04-14,Bi-weekly,1,Equity
+M019,Mentor_019,Faculty,MedTech,39,2,4.5,2022-11-17,Monthly,1,Pro-bono
+M020,Mentor_020,Alumni,DeepTech,11,9,4.1,2023-09-03,Bi-weekly,1,Honorarium
+M021,Mentor_021,Alumni,SpaceTech,36,3,4.3,2023-05-17,Weekly,1,Honorarium
+M022,Mentor_022,Investor,MedTech,5,6,4.9,2023-05-12,Bi-weekly,1,Honorarium
+M023,Mentor_023,Serial Entrepreneur,Sustainability,33,7,4.5,2023-03-02,On-demand,1,Pro-bono
+M024,Mentor_024,Serial Entrepreneur,AgriTech,16,5,3.5,2022-08-19,Weekly,1,Honorarium
+M025,Mentor_025,Serial Entrepreneur,SpaceTech,37,9,3.7,2022-04-27,Weekly,1,Honorarium
+M026,Mentor_026,Serial Entrepreneur,AgriTech,30,9,3.8,2023-03-12,Monthly,1,Equity
+M027,Mentor_027,Alumni,FinTech,4,8,3.9,2022-03-31,On-demand,1,Pro-bono
+M028,Mentor_028,Alumni,CleanEnergy,39,6,4.8,2023-09-17,On-demand,1,Pro-bono
+M029,Mentor_029,Alumni,CleanEnergy,5,10,4.0,2022-10-15,Bi-weekly,1,Equity
+M030,Mentor_030,Faculty,FinTech,38,5,4.9,2023-06-11,Monthly,1,Honorarium

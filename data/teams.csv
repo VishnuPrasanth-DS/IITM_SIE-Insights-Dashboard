@@ -1,0 +1,121 @@
+team_id,team_name,program,domain,stage,formed_date,team_size,is_active,mentor_id,college
+T001,Team_FinT_001,Nirmaan,FinTech,Idea,2023-05-17,3,1,M004,BITS Pilani
+T002,Team_MedT_002,Nirmaan,MedTech,MVP,2024-05-14,2,0,M007,NIT Trichy
+T003,Team_Clea_003,Nirmaan,CleanEnergy,Idea,2025-01-21,5,1,M019,Anna Univ
+T004,Team_Heal_004,Nirmaan,HealthTech,Idea,2024-05-15,4,1,M007,IISc
+T005,Team_EdTe_005,CFI,EdTech,Idea,2024-01-06,8,1,M009,IISc
+T006,Team_EdTe_006,CFI,EdTech,Prototype,2024-02-15,2,1,M027,BITS Pilani
+T007,Team_MedT_007,Nirmaan,MedTech,Scaling,2023-01-29,7,0,M022,NIT Trichy
+T008,Team_Clea_008,Nirmaan,CleanEnergy,Graduated,2022-07-26,5,1,M021,IISc
+T009,Team_Clea_009,CFI,CleanEnergy,Prototype,2023-07-01,7,1,M021,IIT Madras
+T010,Team_Clea_010,Nirmaan,CleanEnergy,Idea,2022-12-01,5,1,M030,BITS Pilani
+T011,Team_Deep_011,Nirmaan,DeepTech,Prototype,2022-04-25,3,1,M026,Anna Univ
+T012,Team_MedT_012,CFI,MedTech,Idea,2023-10-07,3,1,M013,BITS Pilani
+T013,Team_Clea_013,Nirmaan,CleanEnergy,Prototype,2025-02-23,6,1,M019,IIT Bombay
+T014,Team_Clea_014,Nirmaan,CleanEnergy,Prototype,2022-10-11,6,1,M025,IIT Madras
+T015,Team_Heal_015,Nirmaan,HealthTech,Idea,2024-05-14,6,0,M013,VIT
+T016,Team_Sust_016,Both,Sustainability,MVP,2022-01-24,7,1,M022,VIT
+T017,Team_Deep_017,Nirmaan,DeepTech,Scaling,2022-08-17,4,1,M015,IIT Madras
+T018,Team_FinT_018,Both,FinTech,Scaling,2024-10-22,8,1,M030,IIT Madras
+T019,Team_Sust_019,Nirmaan,Sustainability,Prototype,2025-06-01,3,1,M025,NIT Trichy
+T020,Team_Sust_020,Nirmaan,Sustainability,Scaling,2022-01-02,6,1,M001,IIT Madras
+T021,Team_FinT_021,Both,FinTech,Scaling,2023-05-06,2,1,M019,IIT Madras
+T022,Team_EdTe_022,CFI,EdTech,Prototype,2024-12-26,8,1,M022,IIT Bombay
+T023,Team_Sust_023,Both,Sustainability,Idea,2025-05-27,5,1,M030,VIT
+T024,Team_FinT_024,Nirmaan,FinTech,MVP,2024-03-28,7,1,M015,VIT
+T025,Team_EdTe_025,Nirmaan,EdTech,Prototype,2023-11-24,2,1,M008,VIT
+T026,Team_Agri_026,CFI,AgriTech,Idea,2023-04-14,2,1,M028,Anna Univ
+T027,Team_Spac_027,CFI,SpaceTech,Prototype,2023-03-15,6,1,M030,VIT
+T028,Team_Spac_028,Nirmaan,SpaceTech,Prototype,2024-04-13,3,0,M022,IIT Bombay
+T029,Team_Agri_029,CFI,AgriTech,Prototype,2022-07-21,2,1,M011,IISc
+T030,Team_Clea_030,Nirmaan,CleanEnergy,Prototype,2025-01-03,5,1,M006,Anna Univ
+T031,Team_EdTe_031,Nirmaan,EdTech,Scaling,2024-06-26,8,1,M018,IIT Madras
+T032,Team_Agri_032,CFI,AgriTech,Graduated,2022-07-11,8,1,M006,IIT Bombay
+T033,Team_Robo_033,Nirmaan,Robotics,Prototype,2022-05-01,3,1,M013,Anna Univ
+T034,Team_FinT_034,Both,FinTech,Scaling,2024-05-16,7,1,M026,VIT
+T035,Team_Clea_035,Nirmaan,CleanEnergy,Prototype,2023-08-31,3,1,M019,BITS Pilani
+T036,Team_Agri_036,Nirmaan,AgriTech,MVP,2022-04-13,6,1,M030,IISc
+T037,Team_Sust_037,Nirmaan,Sustainability,Idea,2022-06-14,8,1,M020,IIT Madras
+T038,Team_EdTe_038,Nirmaan,EdTech,Prototype,2025-03-12,3,1,M002,VIT
+T039,Team_MedT_039,CFI,MedTech,MVP,2024-12-06,4,1,M007,BITS Pilani
+T040,Team_Robo_040,Nirmaan,Robotics,Prototype,2022-09-26,7,1,M015,Anna Univ
+T041,Team_Agri_041,Both,AgriTech,Graduated,2024-07-27,6,1,M004,IIT Madras
+T042,Team_Heal_042,Nirmaan,HealthTech,MVP,2023-12-16,2,1,M012,Anna Univ
+T043,Team_FinT_043,CFI,FinTech,Scaling,2025-06-06,8,1,M001,BITS Pilani
+T044,Team_EdTe_044,Nirmaan,EdTech,Prototype,2022-10-03,4,0,M004,BITS Pilani
+T045,Team_MedT_045,Nirmaan,MedTech,Prototype,2023-03-08,7,1,M022,BITS Pilani
+T046,Team_FinT_046,Nirmaan,FinTech,MVP,2022-04-15,2,1,M027,Anna Univ
+T047,Team_Heal_047,CFI,HealthTech,Prototype,2023-06-21,3,1,M018,BITS Pilani
+T048,Team_EdTe_048,CFI,EdTech,Idea,2022-11-02,6,0,M012,VIT
+T049,Team_Agri_049,Nirmaan,AgriTech,Prototype,2023-09-24,4,1,M026,IISc
+T050,Team_Clea_050,CFI,CleanEnergy,Prototype,2022-07-30,4,1,M029,IISc
+T051,Team_Heal_051,CFI,HealthTech,MVP,2023-04-30,8,1,M026,IISc
+T052,Team_Heal_052,CFI,HealthTech,Prototype,2023-11-12,8,1,M026,BITS Pilani
+T053,Team_FinT_053,Nirmaan,FinTech,Scaling,2022-11-23,8,1,M013,IISc
+T054,Team_Clea_054,CFI,CleanEnergy,Prototype,2024-07-31,4,1,M026,IISc
+T055,Team_Clea_055,CFI,CleanEnergy,Idea,2024-03-27,4,1,M003,IISc
+T056,Team_Robo_056,CFI,Robotics,MVP,2025-01-03,4,1,M004,Anna Univ
+T057,Team_FinT_057,CFI,FinTech,Graduated,2022-03-20,2,1,M012,BITS Pilani
+T058,Team_Sust_058,Nirmaan,Sustainability,Prototype,2022-08-25,5,1,M007,Anna Univ
+T059,Team_Sust_059,CFI,Sustainability,Prototype,2025-01-07,7,1,M024,BITS Pilani
+T060,Team_EdTe_060,Nirmaan,EdTech,Prototype,2023-11-08,6,1,M028,IIT Madras
+T061,Team_FinT_061,Nirmaan,FinTech,Prototype,2024-04-16,4,1,M010,VIT
+T062,Team_Robo_062,CFI,Robotics,Prototype,2022-12-23,6,1,M013,VIT
+T063,Team_Clea_063,Nirmaan,CleanEnergy,Prototype,2024-05-30,8,1,M021,Anna Univ
+T064,Team_Clea_064,Nirmaan,CleanEnergy,Prototype,2024-11-12,5,1,M026,BITS Pilani
+T065,Team_Sust_065,CFI,Sustainability,Idea,2025-06-22,4,0,M025,NIT Trichy
+T066,Team_Clea_066,Nirmaan,CleanEnergy,Prototype,2022-10-29,2,0,M016,VIT
+T067,Team_Robo_067,Nirmaan,Robotics,Idea,2025-03-24,3,1,M013,IIT Bombay
+T068,Team_Agri_068,CFI,AgriTech,Idea,2022-08-07,8,1,M006,IISc
+T069,Team_Agri_069,Both,AgriTech,MVP,2025-02-15,3,1,M004,IIT Bombay
+T070,Team_Sust_070,CFI,Sustainability,Prototype,2025-02-18,6,1,M025,IIT Bombay
+T071,Team_Sust_071,Nirmaan,Sustainability,MVP,2024-05-23,8,1,M015,NIT Trichy
+T072,Team_FinT_072,Nirmaan,FinTech,Prototype,2023-05-22,8,1,M025,IISc
+T073,Team_FinT_073,Nirmaan,FinTech,MVP,2024-06-19,2,1,M008,Anna Univ
+T074,Team_EdTe_074,CFI,EdTech,Scaling,2022-10-11,3,1,M023,NIT Trichy
+T075,Team_Robo_075,Nirmaan,Robotics,Idea,2023-11-09,6,1,M002,NIT Trichy
+T076,Team_MedT_076,Nirmaan,MedTech,Prototype,2022-02-10,8,1,M019,IIT Bombay
+T077,Team_FinT_077,Nirmaan,FinTech,Graduated,2024-03-09,8,1,M027,IIT Bombay
+T078,Team_MedT_078,Nirmaan,MedTech,MVP,2023-03-28,5,1,M014,IIT Bombay
+T079,Team_Robo_079,CFI,Robotics,Prototype,2022-12-05,8,1,M005,VIT
+T080,Team_MedT_080,Nirmaan,MedTech,Graduated,2025-03-01,7,0,M021,IIT Bombay
+T081,Team_Agri_081,CFI,AgriTech,Prototype,2023-06-17,5,1,M015,Anna Univ
+T082,Team_FinT_082,CFI,FinTech,Scaling,2024-05-13,4,1,M016,IIT Madras
+T083,Team_Deep_083,Nirmaan,DeepTech,Idea,2023-04-05,7,0,M021,IIT Madras
+T084,Team_Clea_084,Nirmaan,CleanEnergy,Graduated,2022-02-11,6,1,M005,IIT Bombay
+T085,Team_Clea_085,Nirmaan,CleanEnergy,MVP,2024-08-10,7,1,M012,NIT Trichy
+T086,Team_EdTe_086,Nirmaan,EdTech,Graduated,2022-12-02,4,0,M001,Anna Univ
+T087,Team_Robo_087,Nirmaan,Robotics,Graduated,2024-03-23,7,1,M019,BITS Pilani
+T088,Team_FinT_088,Nirmaan,FinTech,Prototype,2025-05-14,8,1,M019,IISc
+T089,Team_Deep_089,CFI,DeepTech,MVP,2022-05-22,6,1,M001,IISc
+T090,Team_Robo_090,CFI,Robotics,Prototype,2024-01-12,7,1,M015,BITS Pilani
+T091,Team_Sust_091,CFI,Sustainability,Idea,2023-07-08,6,1,M018,IISc
+T092,Team_MedT_092,Nirmaan,MedTech,Prototype,2023-07-04,4,1,M027,IIT Madras
+T093,Team_Spac_093,CFI,SpaceTech,Prototype,2025-03-13,6,1,M011,IIT Madras
+T094,Team_Spac_094,Nirmaan,SpaceTech,Prototype,2023-03-11,4,1,M011,Anna Univ
+T095,Team_FinT_095,Nirmaan,FinTech,MVP,2025-02-12,2,1,M007,IIT Madras
+T096,Team_Sust_096,CFI,Sustainability,Prototype,2023-05-08,7,1,M023,IIT Bombay
+T097,Team_FinT_097,CFI,FinTech,Idea,2023-03-30,5,1,M010,BITS Pilani
+T098,Team_Sust_098,Nirmaan,Sustainability,Prototype,2023-12-06,5,1,M018,Anna Univ
+T099,Team_FinT_099,CFI,FinTech,Prototype,2023-05-30,3,1,M007,Anna Univ
+T100,Team_Heal_100,CFI,HealthTech,MVP,2023-01-28,3,1,M009,BITS Pilani
+T101,Team_MedT_101,Nirmaan,MedTech,Scaling,2023-08-03,2,1,M010,NIT Trichy
+T102,Team_Sust_102,CFI,Sustainability,Prototype,2022-09-17,4,0,M002,VIT
+T103,Team_Spac_103,CFI,SpaceTech,Graduated,2022-07-30,8,0,M010,IIT Bombay
+T104,Team_Agri_104,Nirmaan,AgriTech,Prototype,2023-06-02,8,1,M027,IIT Madras
+T105,Team_Agri_105,CFI,AgriTech,Idea,2022-11-07,3,1,M010,IIT Madras
+T106,Team_Robo_106,Both,Robotics,Idea,2025-05-26,6,1,M008,IISc
+T107,Team_Spac_107,Nirmaan,SpaceTech,Prototype,2023-09-01,8,1,M014,Anna Univ
+T108,Team_EdTe_108,Nirmaan,EdTech,Idea,2023-03-02,7,1,M022,IIT Madras
+T109,Team_EdTe_109,CFI,EdTech,Idea,2022-11-17,2,1,M023,VIT
+T110,Team_FinT_110,Nirmaan,FinTech,Idea,2023-08-03,7,1,M003,BITS Pilani
+T111,Team_MedT_111,CFI,MedTech,Prototype,2023-02-10,5,0,M008,BITS Pilani
+T112,Team_Heal_112,CFI,HealthTech,Prototype,2022-05-27,2,1,M010,VIT
+T113,Team_FinT_113,Nirmaan,FinTech,MVP,2024-06-18,2,1,M010,BITS Pilani
+T114,Team_Sust_114,CFI,Sustainability,Prototype,2024-10-08,5,0,M002,IIT Bombay
+T115,Team_Agri_115,Nirmaan,AgriTech,MVP,2022-07-07,3,1,M027,IISc
+T116,Team_FinT_116,Nirmaan,FinTech,Graduated,2025-03-26,2,1,M006,IIT Bombay
+T117,Team_FinT_117,Nirmaan,FinTech,Prototype,2023-01-07,6,1,M027,IIT Bombay
+T118,Team_Robo_118,Both,Robotics,Prototype,2023-11-14,4,1,M028,NIT Trichy
+T119,Team_FinT_119,CFI,FinTech,MVP,2024-03-31,8,1,M002,IIT Bombay
+T120,Team_EdTe_120,CFI,EdTech,Prototype,2024-04-07,8,1,M001,BITS Pilani
